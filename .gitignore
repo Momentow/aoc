@@ -2,3 +2,5 @@
 target/
 *.lock
 
+example.txt
+input.txt
